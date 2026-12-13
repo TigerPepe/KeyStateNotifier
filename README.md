@@ -1,5 +1,5 @@
 ## AI DISCLOSURE
-This project was 100% made with Gemini <!-- Sorry about it not being human made slop -->, functionality testing, publishing, uploading and README.md was made by the creator/prompter himself.
+This project was 100% made with Gemini<!-- Sorry about it not being human made slop --> as I don't know Windows Forms, functionality testing, publishing, uploading and README.md creation done made by the creator/prompter himself.
 ## DESCRIPTION
 KeyStateNotifier notifies the user whenever ```caps lock```, ```num lock``` or ```scroll lock``` has been pressed and which state they are in.<br/>Especially great if user doesn't have the 3 status LED on their keyboard.
 ### FUNCTIONS
